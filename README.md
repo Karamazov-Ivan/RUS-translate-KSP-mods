@@ -17,9 +17,9 @@
 - Near Future Exploration
 - OPT (Только описание предметов. Изменение названия предметов ломает RasterPropMonitor)
 - SCANsat
-- QuickGoTo (Текстуры)
 - RasterPropMonitor (***Папки: ASET и JSI.*** Добавляет поддержку кириллицы для мониторов. За адаптацию спасибо [@vzedra](https://github.com/vzedra?) [Источник](https://github.com/FirstPersonKSP/RasterPropMonitor/issues/157))
 - Achievements Updated
+- QuickGoTo (Текстуры):  <img width="75" height="298" alt="изображение" src="https://github.com/user-attachments/assets/a11578c2-4561-4f5c-9836-44fa8cbebd23" />
 
 Как скачать:
 
