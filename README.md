@@ -24,3 +24,10 @@
 Как скачать:
 
 <img width="558" height="556" alt="изображение" src="https://github.com/user-attachments/assets/3c589bd0-5212-4f34-b6e0-1bb79df80953" />
+
+- Больше переводов. Личный совет:
+
+(Не связанный с данным репозиторием)
+https://github.com/WLAXID/ksp-ru-localization?ysclid=my7oljpqrc303940873
+
+
