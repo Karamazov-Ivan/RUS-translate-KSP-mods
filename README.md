@@ -19,6 +19,7 @@
 - SCANsat
 - QuickGoTo (Текстуры)
 - RasterPropMonitor (***Папки: ASET и JSI.*** Добавляет поддержку кириллицы для мониторов. За адаптацию спасибо [@vzedra](https://github.com/vzedra?) [Источник](https://github.com/FirstPersonKSP/RasterPropMonitor/issues/157))
+- Achievements Updated
 
 Как скачать:
 
