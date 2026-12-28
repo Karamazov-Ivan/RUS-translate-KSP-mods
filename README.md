@@ -28,6 +28,7 @@
 - Больше переводов. Личный совет:
 
 (Не связанный с данным репозиторием)
+
 https://github.com/WLAXID/ksp-ru-localization?ysclid=my7oljpqrc303940873
 
 
